@@ -38,6 +38,7 @@ Support Companion supports a wide range of configurations through **MDM Profiles
 | `KnowledgeBaseUrl` | String | None | False | If configured, a menu item "Knowledge base" will show up where the user can browse the page from the UI. |
 | `MenuShowCompanyPortal` | Bool | True | False | Configures whether to show the Company Portal menu item. |
 | `MenuShowKnowledgeBase` | Bool | True | False | Configures whether to show the Knowledge Base menu item. |
+
 ---
 
 ## Desktop info configuration
@@ -50,6 +51,12 @@ Customize the information displayed on the desktop:
    - 5: Hardware Specifications, Network Information, System Information, Storage, Support
 - DesktopInfoHideItems: Specifies which items to hide (e.g., IPAddress).
 - DesktopInfoFontSize: Adjusts the font size.
+
+---
+
+## A note on icons
+When configuring icons for custom widgets or actions, the icon name should be a SF Symbols name. For example `questionmark`.
+
 ---
 
 ## Example Configuration

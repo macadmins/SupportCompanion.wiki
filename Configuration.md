@@ -40,6 +40,17 @@ Support Companion supports a wide range of configurations through **MDM Profiles
 | `MenuShowKnowledgeBase` | Bool | True | False | Configures whether to show the Knowledge Base menu item. |
 ---
 
+## Desktop info configuration
+Customize the information displayed on the desktop:
+- DesktopInfoLevel: Controls the amount of detail (1-5).
+   - 1: Hardware Specifications
+   - 2: Hardware Specifications, Network Information
+   - 3: Hardware Specifications, Network Information, System Information
+   - 4: Hardware Specifications, Network Information, System Information, Storage
+   - 5: Hardware Specifications, Network Information, System Information, Storage, Support
+- DesktopInfoHideItems: Specifies which items to hide (e.g., IPAddress).
+- DesktopInfoFontSize: Adjusts the font size.
+
 ## Example Configuration
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>

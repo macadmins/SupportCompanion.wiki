@@ -34,7 +34,7 @@ Support Companion supports a wide range of configurations through **MDM Profiles
 | `DesktopInfoHideItems` | Array | None | False | Use this array to determine which information to hide. Available items are: `HostName`, `Model`, `SerialNumber`, `Processor`, `IPAddress`, `Memory`, `OSBuild`, `OSVersion`, `LastRestart`, `FileVault`, `StorageName`, `SupportPhone`, `SupportEmail` |
 | `DesktopInfoBackgroundOpacity` | Real | 0.001 | False | Configures the background opacity for the desktop info. Configure a value between 1.0 - 0.1 |
 | `DesktopInfoFontSize` | Integer | 14 | False | Configures the font size for the desktop info. |
-| `CustomCardsPath` | String | None | False | Configures a path to a JSON file containing custom widgets to show on the Home view. |
+| `CustomCardPath` | String | None | False | Configures a path to a JSON file containing custom widgets to show on the Home view. An example script can be [found here](https://github.com/macadmins/SupportCompanion/blob/SCSwift/ExampleScripts/custom_cards.py) |
 | `KnowledgeBaseUrl` | String | None | False | If configured, a menu item "Knowledge base" will show up where the user can browse the page from the UI. |
 | `MenuShowIdentity` | Bool | True | False | Configures whether to show the Identity menu item. |
 | `MenuShowApps` | Bool | True | False | Configures whether to show the Apps menu item. |

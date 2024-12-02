@@ -50,6 +50,7 @@ Customize the information displayed on the desktop:
    - 5: Hardware Specifications, Network Information, System Information, Storage, Support
 - DesktopInfoHideItems: Specifies which items to hide (e.g., IPAddress).
 - DesktopInfoFontSize: Adjusts the font size.
+---
 
 ## Example Configuration
 ```xml

@@ -20,3 +20,5 @@ user if they have available software updates for example.
 To view logs, run the following command in Terminal:
 ```bash
 log stream --debug --info --predicate 'subsystem contains "com.github.macadmins.SupportCompanion"'
+
+Or by searching for `subsystem: com.github.macadmins.SupportCompanion` in the Console app.

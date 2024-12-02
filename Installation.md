@@ -20,7 +20,7 @@ After installation, the following files will be added to your system:
 ## Uninstallation
 
 An uninstaller script is included in the app bundle. The script can be found in the following location:
-`/Applications/SupportCompanion.app/Contents/Resources/Uninstall.sh`
+`/Applications/SupportCompanion.app/Contents/Resources/Uninstall.zsh`
 
 ---
 

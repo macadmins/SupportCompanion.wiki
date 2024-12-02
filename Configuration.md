@@ -36,6 +36,9 @@ Support Companion supports a wide range of configurations through **MDM Profiles
 | `DesktopInfoFontSize` | Integer | 14 | False | Configures the font size for the desktop info. |
 | `CustomCardsPath` | String | None | False | Configures a path to a JSON file containing custom widgets to show on the Home view. |
 | `KnowledgeBaseUrl` | String | None | False | If configured, a menu item "Knowledge base" will show up where the user can browse the page from the UI. |
+| `MenuShowIdentity` | Bool | True | False | Configures whether to show the Identity menu item. |
+| `MenuShowApps` | Bool | True | False | Configures whether to show the Apps menu item. |
+| `MenuShowSelfService` | Bool | True | False | Configures whether to show the Self Service menu item. |
 | `MenuShowCompanyPortal` | Bool | True | False | Configures whether to show the Company Portal menu item. |
 | `MenuShowKnowledgeBase` | Bool | True | False | Configures whether to show the Knowledge Base menu item. |
 

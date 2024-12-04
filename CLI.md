@@ -8,7 +8,9 @@ The Support Companion application includes a Command Line Interface (CLI) to hel
 
 To use the CLI, navigate to the application’s Resources folder:
 ```bash
-cd /Applications/SupportCompanion/Contents/Resources/
+cd /Applications/SupportCompanion.app/Contents/Resources/
+```
+```bash
 ./SupportCompanionCLI <command>
 ```
 

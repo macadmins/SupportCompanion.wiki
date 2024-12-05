@@ -14,11 +14,7 @@ This major update introduces several changes that impact bundle identifiers, ico
 
 ### Uninstalling Previous Versions
 
-To remove version 1.x, run the provided uninstall script as part of your pre-installation process or through a separate script. The script is located at:
-
-```bash
-/Applications/Utilities/SupportCompanion.app/Contents/Resources/Uninstall.sh
-```
+Previous version will be uninstalled as part of the preinstall script for 2.0
 
 ## Configuration Changes in Version 2.0
 
@@ -47,8 +43,7 @@ The following keys are no longer supported:
 ## Recommendations
 
 Before upgrading to version 2.0:
-1. Uninstall Version 1.x using the provided script.
-2. Update MDM Profiles to reflect the changes in configuration keys.
-3. Test your configuration with version 2.0 to ensure compatibility with the new structure.
+1. Update MDM Profiles to reflect the changes in configuration keys.
+2. Test your configuration with version 2.0 to ensure compatibility with the new structure.
 
 For additional details or troubleshooting assistance, refer to the updated documentation.

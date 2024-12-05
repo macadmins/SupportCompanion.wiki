@@ -30,7 +30,7 @@ Support Companion supports a wide range of configurations through **MDM Profiles
 | `LogFolders` | Array | /Library/Logs/Microsoft | False | Configures the log folders to gather logs from. Only used when gathering logs. |
 | `Actions` | Array | None | False | Configures custom actions to add to the tray menu and in Self Service view. If `Description` is configured it will show in the Self Service view and if `IsPrivileged` is set to `true` the action will be run by the privileged helper. See example below. |
 | `ShowDesktopInfo` | Bool | False | False | Configures whether to show information on the desktop. |
-| `DesktopPosition` | String | LowerRight | False | Configures the position of the desktop info, available positions are: `UpperLeft`, `UpperRight`, `BottomLeft`, `BottomRight` |
+| `DesktopPosition` | String | LowerRight | False | Configures the position of the desktop info, available positions are: `UpperLeft`, `UpperRight`, `LowerLeft`, `LowerRight` |
 | `DesktopInfoLevel` | Integer | 4 | False | Configures the level of information to show on the desktop, available levels are: `1`, `2`, `3`, `4`, `5` |
 | `DesktopInfoHideItems` | Array | None | False | Use this array to determine which information to hide. Available items are: `HostName`, `Model`, `SerialNumber`, `Processor`, `IPAddress`, `Memory`, `OSBuild`, `OSVersion`, `LastRestart`, `FileVault`, `StorageName`, `SupportPhone`, `SupportEmail`. It is also possible to hide entire sections, `Hardware Specifications`, `System Information`, `Network Information`, `Storage`, `Support`. |
 | `DesktopInfoBackgroundOpacity` | Real | 0.001 | False | Configures the background opacity for the desktop info. Configure a value between 1.0 - 0.1 |

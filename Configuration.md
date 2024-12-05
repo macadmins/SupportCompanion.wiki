@@ -26,7 +26,7 @@ Support Companion supports a wide range of configurations through **MDM Profiles
 | `SoftwareUpdateNotificationButtonText` | String | Update Now 🚀 | False | Configures the button text for notifications for Software Updates notifications |
 | `AppUpdateNotificationMessage` | String | App Updates Available. Please update your apps to the latest version. | False | Configures the message for notifications for App Updates notifications |
 | `AppUpdateNotificationButtonText` | String | Update Now 🚀 | False | Configures the button text for notifications for App Updates notifications |
-| `Mode` | String | Dynamic | False | Configures the app to show application info for either Munki, Intune or to use System profiler for app info. The app tries to dynamically detect which mode to use. See table below. Available modes are `Munki`, `Intune` and `SystemProfiler`. |
+| `Mode` | String | Dynamic | False | Configures the app to show application info for either Munki, Intune or to use System profiler for app info. The app tries to dynamically detect which mode to use. See info below. Available modes are `Munki`, `Intune` and `SystemProfiler`. |
 | `LogFolders` | Array | /Library/Logs/Microsoft | False | Configures the log folders to gather logs from. Only used when gathering logs. |
 | `Actions` | Array | None | False | Configures custom actions to add to the tray menu and in Self Service view. If `Description` is configured it will show in the Self Service view and if `IsPrivileged` is set to `true` the action will be run by the privileged helper. See example below. |
 | `ShowDesktopInfo` | Bool | False | False | Configures whether to show information on the desktop. |
@@ -42,6 +42,14 @@ Support Companion supports a wide range of configurations through **MDM Profiles
 | `MenuShowSelfService` | Bool | True | False | Configures whether to show the Self Service menu item. |
 | `MenuShowCompanyPortal` | Bool | True | False | Configures whether to show the Company Portal menu item. |
 | `MenuShowKnowledgeBase` | Bool | True | False | Configures whether to show the Knowledge Base menu item. |
+
+---
+
+## Mode Detection:
+The app will automatically detect and set its operational mode at startup based on the following conditions:
+- **Munki Mode:** If both Company Portal and Managed Software Center are present, or only Managed Software Center is present.
+- **Intune Mode:** If only Company Portal is present.
+- **SystemProfiler Mode:** If neither Company Portal nor Managed Software Center is present.
 
 ---
 

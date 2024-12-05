@@ -32,7 +32,7 @@ Support Companion supports a wide range of configurations through **MDM Profiles
 | `ShowDesktopInfo` | Bool | False | False | Configures whether to show information on the desktop. |
 | `DesktopPosition` | String | LowerRight | False | Configures the position of the desktop info, available positions are: `UpperLeft`, `UpperRight`, `BottomLeft`, `BottomRight` |
 | `DesktopInfoLevel` | Integer | 4 | False | Configures the level of information to show on the desktop, available levels are: `1`, `2`, `3`, `4`, `5` |
-| `DesktopInfoHideItems` | Array | None | False | Use this array to determine which information to hide. Available items are: `HostName`, `Model`, `SerialNumber`, `Processor`, `IPAddress`, `Memory`, `OSBuild`, `OSVersion`, `LastRestart`, `FileVault`, `StorageName`, `SupportPhone`, `SupportEmail` |
+| `DesktopInfoHideItems` | Array | None | False | Use this array to determine which information to hide. Available items are: `HostName`, `Model`, `SerialNumber`, `Processor`, `IPAddress`, `Memory`, `OSBuild`, `OSVersion`, `LastRestart`, `FileVault`, `StorageName`, `SupportPhone`, `SupportEmail`. It is also possible to hide entire sections, `Hardware Specifications`, `System Information`, `Network Information`, `Storage`, `Support`. |
 | `DesktopInfoBackgroundOpacity` | Real | 0.001 | False | Configures the background opacity for the desktop info. Configure a value between 1.0 - 0.1 |
 | `DesktopInfoFontSize` | Integer | 14 | False | Configures the font size for the desktop info. |
 | `CustomCardPath` | String | None | False | Configures a path to a JSON file containing custom widgets to show on the Home view. An example script can be [found here](https://github.com/macadmins/SupportCompanion/blob/SCSwift/ExampleScripts/custom_cards.py) |
@@ -61,7 +61,7 @@ Customize the information displayed on the desktop:
    - 3: Hardware Specifications, Network Information, System Information
    - 4: Hardware Specifications, Network Information, System Information, Storage
    - 5: Hardware Specifications, Network Information, System Information, Storage, Support
-- DesktopInfoHideItems: Specifies which items to hide (e.g., IPAddress).
+- DesktopInfoHideItems: Specifies which items to hide (e.g., IPAddress). It also also possible to hide entire sections. For example, if `DesktopInfoLevel` is set to `5`, you can hide `Network Information` and show the rest of the categories. This allows for ultimate flexibility.
 - DesktopInfoFontSize: Adjusts the font size.
 
 ---

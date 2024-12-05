@@ -39,6 +39,7 @@ The following keys are no longer supported:
    - Previously a string, now an integer.
    - Removed string values: Minimal, Hardware, Full, Custom.
    - New accepted values: 1 through 5.
+- `DesktopPosition` -> Changed to `DesktopInfoWindowPosition`
 
 ## Recommendations
 

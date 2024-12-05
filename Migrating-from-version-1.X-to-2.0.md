@@ -27,15 +27,15 @@ Some configuration keys have been deprecated or changed in version 2.0. Ensure y
 ### Deprecated Keys
 
 The following keys are no longer supported:
-- `BrandColor`
-- `HiddenWidgets`
+- `BrandColor` -> Replaced by `AccentColor`
+- `HiddenWidgets` -> Replaced by `HiddenCards`
 - `CustomColors`
 - `IntuneMode`
 - `ShowMenuToggle`
 - `DesktopInfoCustomItems`
 - `DesktopInfoBackgroundColor`
 - `DesktopInfoColorHighlight`
-- `CustomWidgetsPath`
+- `CustomWidgetsPath` -> Replaced by `CustomCardPath`
 - `SystemProfilerApps`
 
 ### Changed Keys

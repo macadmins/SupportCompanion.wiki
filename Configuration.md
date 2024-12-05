@@ -11,6 +11,7 @@ Support Companion supports a wide range of configurations through **MDM Profiles
 | `BrandName` | String | Support Companion | False | Configures the brand name shown in the menu |
 | `AccentColor` | String | User primary accent color | False | Configures the brand color shown in the app, specify in hex format |
 | `BrandLogo` | String | None | False | Configures the brand logo shown in the apps side menu. Specify a base64 string |
+| `BrandLogoLight | String | None | False | Configures the brand logo shown in the apps side menu when light theme is used. Specify a base64 string |
 | `SupportPageUrl` | String | None | False | Configures the URL to open when the user clicks on the Get Support button |
 | `ChangePasswordUrl` | String | None | False | Configures the URL to open when the user clicks on the Change Password button |
 | `ChangePasswordMode` | String | local | False | Configures the mode for the Change Password button, available modes are: `local`, `SSOExtension`, `url` |
@@ -81,7 +82,7 @@ When configuring icons for custom widgets or actions, the icon name should be a 
 			<string>9C1EF466-BFEC-462F-930E-38BB9965B21F</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
-            <key>Title</key>
+            <key>BrandName</key>
             <string>AwesomeCorp</string>
             <key>HiddenCards</key>
             <array>
@@ -153,7 +154,7 @@ When configuring icons for custom widgets or actions, the icon name should be a 
 		</dict>
 	</array>
 	<key>PayloadDisplayName</key>
-	<string>FirstApp</string>
+	<string>SupportCompanion</string>
 	<key>PayloadIdentifier</key>
 	<string>5.A2283B66-D43C-48FF-BD1D-CE0EBB4CCA22</string>
 	<key>PayloadType</key>

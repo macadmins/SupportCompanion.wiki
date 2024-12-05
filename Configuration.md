@@ -72,6 +72,71 @@ When configuring icons for custom widgets or actions, the icon name should be a 
 	<key>PayloadContent</key>
 	<array>
 		<dict>
+			<key>Actions</key>
+			<array>
+				<dict>
+					<key>Command</key>
+					<string>killall pboard</string>
+					<key>Description</key>
+					<string>Restarts pasteborad, useful if copy&amp;Paste is not working.</string>
+					<key>Icon</key>
+					<string>document.on.document.fill</string>
+					<key>Name</key>
+					<string>Restart clipboard</string>
+				</dict>
+				<dict>
+					<key>Command</key>
+					<string>defaults write com.apple.finder AppleShowAllFiles YES &amp;&amp; pkill Finder</string>
+					<key>Description</key>
+					<string>Shows hidden files in Finder. Will restart Finder once initiated.</string>
+					<key>Icon</key>
+					<string>eye.fill</string>
+					<key>Name</key>
+					<string>Show hidden files</string>
+				</dict>
+				<dict>
+					<key>Command</key>
+					<string>networksetup -setairportpower en0 off &amp;&amp; sleep 3 &amp;&amp; networksetup -setairportpower en0 on</string>
+					<key>Description</key>
+					<string>Restarts the WiFi interface to resolve connectivity issues, such as slow speeds, dropped connections, or inability to connect to networks. This action can help refresh the network adapter and clear temporary issues without needing to restart the entire system.</string>
+					<key>Icon</key>
+					<string>wifi</string>
+					<key>Name</key>
+					<string>Restart WiFi</string>
+				</dict>
+				<dict>
+					<key>Command</key>
+					<string>killall IntuneMdmAgent</string>
+					<key>Description</key>
+					<string>Restarts Intune MDM Agent. Useful if troubleshooting scripts or app installs from Intune.</string>
+					<key>Icon</key>
+					<string>app</string>
+					<key>IsPrivileged</key>
+					<true/>
+					<key>Name</key>
+					<string>Restart Intune Agent</string>
+				</dict>
+			</array>
+			<key>BrandName</key>
+			<string>AwesomeCorp</string>
+			<key>DesktopInfoBackgroundOpacity</key>
+			<real>0.29999999999999999</real>
+			<key>DesktopInfoHideItems</key>
+			<array>
+				<string>SupportPhone</string>
+			</array>
+			<key>DesktopInfoLevel</key>
+			<integer>5</integer>
+			<key>HiddenCards</key>
+			<array>
+				<string>Evergreen</string>
+			</array>
+			<key>KnowledgeBaseUrl</key>
+			<string>https://github.com/macadmins/supportcompanion</string>
+			<key>LogFolders</key>
+			<array>
+				<string>/Library/Logs</string>
+			</array>
 			<key>PayloadDisplayName</key>
 			<string>FirstApp</string>
 			<key>PayloadIdentifier</key>
@@ -82,75 +147,10 @@ When configuring icons for custom widgets or actions, the icon name should be a 
 			<string>9C1EF466-BFEC-462F-930E-38BB9965B21F</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
-            <key>BrandName</key>
-            <string>AwesomeCorp</string>
-            <key>HiddenCards</key>
-            <array>
-               <string>Evergreen</string>
-            <array/>
-            <key>Actions</key>
-            <array>
-                <dict>
-                    <key>Command</key>
-                    <string>killall pboard</string>
-                    <key>Icon</key>
-                    <string>document.on.document.fill</string>
-                    <key>Name</key>
-                    <string>Restart clipboard</string>
-                    <key>Description</key>
-                    <string>Restarts pasteborad, useful if copy&amp;Paste is not working.</string>
-                </dict>
-                <dict>
-                    <key>Command</key>
-                    <string>defaults write com.apple.finder AppleShowAllFiles YES &amp;&amp; pkill Finder</string>
-                    <key>Icon</key>
-                    <string>eye.fill</string>
-                    <key>Name</key>
-                    <string>Show hidden files</string>
-                    <key>Description</key>
-                    <string>Shows hidden files in Finder. Will restart Finder once initiated.</string>
-                </dict>
-                <dict>
-                    <key>Command</key>
-                    <string>networksetup -setairportpower en0 off &amp;&amp; sleep 3 &amp;&amp; networksetup -setairportpower en0 on</string>
-                    <key>Icon</key>
-                    <string>wifi</string>
-                    <key>Name</key>
-                    <string>Restart WiFi</string>
-                    <key>Description</key>
-                    <string>Restarts the WiFi interface to resolve connectivity issues, such as slow speeds, dropped connections, or inability to connect to networks. This action can help refresh the network adapter and clear temporary issues without needing to restart the entire system.</string>
-                </dict>
-                <dict>
-                    <key>Command</key>
-                    <string>killall IntuneMdmAgent</string>
-                    <key>Name</key>
-                    <string>Restart Intune Agent</string>
-                    <key>Icon</key>
-                    <string>app</string>
-                    <key>IsPrivileged</key>
-                    <true/>
-                    <key>Description</key>
-                    <string>Restarts Intune MDM Agent. Useful if troubleshooting scripts or app installs from Intune.</string>
-                </dict>
-            </array>
-            <key>LogFolders</key>
-            <array>
-                <string>/Library/Logs</string>
-            </array>
-            <key>DesktopInfoBackgroundOpacity</key>
-            <real>0.3</real>
-            <key>SupportPhone</key>
-            <string>111-222-333</string>
-            <key>SupportEmail</key>
-            <string>support@awesomecorp.io</string>
-            <key>DesktopInfoLevel</key>
-            <integer>5</integer>
-            <key>KnowledgeBaseUrl</key>
-            <string>https://github.com/macadmins/supportcompanion</string>
-            <key>DesktopInfoHideItems</key>
-            <array>
-                <string>SupportPhone</string>
-            </array>
+			<key>SupportEmail</key>
+			<string>support@awesomecorp.io</string>
+			<key>SupportPhone</key>
+			<string>111-222-333</string>
 		</dict>
 	</array>
 	<key>PayloadDisplayName</key>
@@ -165,3 +165,4 @@ When configuring icons for custom widgets or actions, the icon name should be a 
 	<integer>1</integer>
 </dict>
 </plist>
+

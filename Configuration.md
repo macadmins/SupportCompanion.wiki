@@ -11,7 +11,7 @@ Support Companion supports a wide range of configurations through **MDM Profiles
 | `BrandName` | String | Support Companion | False | Configures the brand name shown in the menu |
 | `AccentColor` | String | User primary accent color | False | Configures the brand color shown in the app, specify in hex format |
 | `BrandLogo` | String | None | False | Configures the brand logo shown in the apps side menu. Specify a base64 string |
-| `BrandLogoLight | String | None | False | Configures the brand logo shown in the apps side menu when light theme is used. Specify a base64 string |
+| `BrandLogoLight` | String | None | False | Configures the brand logo shown in the apps side menu when light theme is used. Specify a base64 string |
 | `SupportPageUrl` | String | None | False | Configures the URL to open when the user clicks on the Get Support button |
 | `ChangePasswordUrl` | String | None | False | Configures the URL to open when the user clicks on the Change Password button |
 | `ChangePasswordMode` | String | local | False | Configures the mode for the Change Password button, available modes are: `local`, `SSOExtension`, `url` |

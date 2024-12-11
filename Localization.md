@@ -5,6 +5,7 @@ Support Companion is localized in the following languages:
 - Norwegian
 - French
 - German
+- Japanese
 
 If the user's macOS language is not listed above, the app will default to **English**.
 

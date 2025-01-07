@@ -1,5 +1,3 @@
-# Features
-
 Support Companion offers the following features for macOS administrators and end-users:
 
 ---

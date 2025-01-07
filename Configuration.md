@@ -35,6 +35,7 @@ Support Companion supports a wide range of configurations through **MDM Profiles
 | `DesktopInfoHideItems` | Array | None | False | Use this array to determine which information to hide. Available items are: `HostName`, `Model`, `SerialNumber`, `Processor`, `IPAddress`, `Memory`, `OSBuild`, `OSVersion`, `LastRestart`, `FileVault`, `StorageName`, `SupportPhone`, `SupportEmail`, `Category`, `Divider`. It is also possible to hide entire sections, `Hardware Specifications`, `System Information`, `Network Information`, `Storage`, `Support`. |
 | `DesktopInfoBackgroundOpacity` | Real | 0.001 | False | Configures the background opacity for the desktop info. Configure a value between 1.0 - 0.1 |
 | `DesktopInfoFontSize` | Integer | 14 | False | Configures the font size for the desktop info. |
+| `DesktopInfoBackgroundFrosted` | Bool | False | False | Enables a frosted glass look on the desktop info when set to `true` |
 | `CustomCardPath` | String | None | False | Configures a path to a JSON file containing custom widgets to show on the Home view. An example script can be [found here](https://github.com/macadmins/SupportCompanion/blob/SCSwift/ExampleScripts/custom_cards.py) |
 | `KnowledgeBaseUrl` | String | None | False | If configured, a menu item "Knowledge base" will show up where the user can browse the page from the UI. |
 | `MenuShowIdentity` | Bool | True | False | Configures whether to show the Identity menu item. |
@@ -42,6 +43,20 @@ Support Companion supports a wide range of configurations through **MDM Profiles
 | `MenuShowSelfService` | Bool | True | False | Configures whether to show the Self Service menu item. |
 | `MenuShowCompanyPortal` | Bool | True | False | Configures whether to show the Company Portal menu item. |
 | `MenuShowKnowledgeBase` | Bool | True | False | Configures whether to show the Knowledge Base menu item. |
+| `ShowLogoInTrayMenu` | Bool | True | False | Hides the configured brand logo in the tray menu when set to `false`. |
+| `MarkdownFilePath` | String | None | False | Configure a path to a Markdown file to show in the menu. |
+| `MarkdownMenuLabel` | String | None | False | Configure the menu label for the custom Markdown view. |
+| `MarkdownMenuIcon` | String | None | False | Configure the icon for the custom Markdown menu item. |
+| `CustomCardsMenuLabel` | String | None | False | Configure the menu label for the custom cards view. |
+| `CustomCardsMenuIcon` | String | None | False | Configure the icon for the custom cards menu item. |
+| `RequirePrivilegedActionAuthentication` | Bool | True | False | When set to `false`, disabled authentication requirement when running privileged actions via CLI. |
+| `EnableElevation` | Bool | False | False | When set to `true` allows the user to elevate to admin during a set time frame. |
+| `RequireResonForElevation` | True | False | Requires the user to enter a reason for the elevation. | 
+| `ReasonMinLength` | Integer | 10 | False | Set a minimum amount of characters the user must enter as the reason. |
+| `MaxElevationTime` | Integer | 5 | False | The amount of time (in minutes) the user is elevated. | 
+| `ElevationWebhookUrl` | String | None | False | When configured, sends the entered elevation reason to a webhook instead of saving to disk. |
+| `ShowElevateTrayCard` | Bool | True | False | Configure wether to show the elevate button in the tray menu or not. |
+| `ElevationSeverity` | Integer | 6 | False | Configure the elevation severity. Defaults to 6 (Informational). |
 
 ---
 
@@ -91,6 +106,8 @@ When configuring icons for custom widgets or actions, the icon name should be a 
 					<string>document.on.document.fill</string>
 					<key>Name</key>
 					<string>Restart clipboard</string>
+                                        <key>ButtonLabel</key>
+                                        <string>Restart</string>
 				</dict>
 				<dict>
 					<key>Command</key>

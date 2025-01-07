@@ -38,12 +38,18 @@ Perform various actions, such as:
 ---
 
 ## Customizations
-- **Custom Cards**: Add custom cards to the Home view.
+- **Custom Cards**: Add custom cards to the Home view or as its own view.
 - **Self Service**: Shows all MDM-configured actions for users to access via the UI.
 - **Desktop Info**: Displays device and system information directly on the desktop.
+- **Markdown view**: Add a custom view based on a Markdown file to the menu.
 
 ---
 
 ## Web Integration
 - **Company Portal**: Displays a web view for Microsoft Intune’s Company Portal.
 - **Knowledge Base**: Includes a web view for your organization's KB.
+
+---
+
+## CLI
+- Run actions, get device info and display current Support Companion status from the terminal.

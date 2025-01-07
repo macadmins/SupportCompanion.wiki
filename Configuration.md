@@ -60,10 +60,10 @@ Support Companion supports a wide range of configurations through **MDM Profiles
 
 ---
 
-## Mode Detection:
+## Mode Detection
 The app will automatically detect and set its operational mode at startup based on the following conditions:
 - **Munki Mode:** If both Company Portal and Managed Software Center are present, or only Managed Software Center is present.
-- **Intune Mode:** If only Company Portal is present.
+- **Intune Mode:** If only Company Portal is present and device is enrolled to a MDM with the url "i.manage.microsoft.com". 
 - **SystemProfiler Mode:** If neither Company Portal nor Managed Software Center is present.
 
 ---

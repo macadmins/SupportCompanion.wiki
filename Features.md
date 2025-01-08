@@ -51,3 +51,9 @@ Perform various actions, such as:
 
 ## CLI
 - Run actions, get device info and display current Support Companion status from the terminal.
+
+--- 
+
+## Admin elevation
+- Let standard users elevate to admin for a set time duration.
+- Require the user to enter a reason for the elevation and either save it to disk or send to a webhook.

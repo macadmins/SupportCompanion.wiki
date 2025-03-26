@@ -22,4 +22,4 @@ This application is built to streamline a variety of tasks, eliminating the need
 - Provides users with actionable tasks like password changes, system reboots, and log gathering.
 - Displays system, battery, disk, and MDM-related information.
 - Includes pluggable workflows for easy customization.
-- Offers full localization support in Swedish, Norwegian, French, German, and English.
+- Offers full localization support in Swedish, Norwegian, French, German, Japanese and English.

@@ -1,60 +1,33 @@
-# CLI Documentation for Support Companion
+# CLI
 
-The Support Companion application includes a Command Line Interface (CLI) to help you perform common operations such as checking the app version, viewing User Defaults settings, and resetting configurations.
+A command line tool ships inside the app bundle:
 
----
-
-## Usage
-
-To use the CLI, navigate to the application’s Resources folder:
 ```bash
-cd /Applications/SupportCompanion.app/Contents/Resources/
-```
-```bash
-./SupportCompanionCLI <command>
+/Applications/SupportCompanion.app/Contents/Resources/SupportCompanionCLI <command>
 ```
 
----
+## Commands
 
-## Available Commands
+| Command | What it does |
+| --- | --- |
+| `version` | The installed app version. |
+| `prefs` | The preferences the app currently sees. |
+| `reset` | Reset preferences to their built-in defaults. |
+| `action <name>` | Trigger one of your actions by name. |
+| `battery` | Battery information. |
+| `device` | Device information. |
+| `storage` | Storage information. |
+| `mdm` | MDM information. |
+| `user` | User information. |
+| `kerberos` | Kerberos SSO information. |
+| `psso` | Platform SSO information. |
+| `help` | This list. |
 
-### help
+## prefs and reset
 
-Displays a list of available commands and their descriptions.
+`prefs` prints what the app reads, which is a useful first step when a setting seems to do nothing:
 
-Example:
-```bash
-./SupportCompanionCLI help
 ```
----
-
-### version
-
-Outputs the installed app version.
-
-Example:
-```bash
-./SupportCompanionCLI version
-```
-
-Output Example:
-```bash
-Support Companion Version: 1.2.3
-```
-
----
-
-### prefs
-
-Prints the current User Defaults settings configured for the app. This includes preferences like notification intervals, branding, or other app-specific configurations.
-
-Example:
-```bash
-./SupportCompanionCLI prefs
-```
-
-Output Example:
-```bash
 Current UserDefaults values for com.github.macadmins.SupportCompanion:
 {
     NotificationTitle = "Support Companion";
@@ -65,46 +38,32 @@ Current UserDefaults values for com.github.macadmins.SupportCompanion:
 }
 ```
 
----
+`reset` puts the preferences the app owns back to their built-in values.
 
-### reset
+Two caveats since 3.0.0:
 
-Resets User Defaults to their default values as specified in the app configuration. Note that configuration profiles (if applied) will override these values.
+- Values forced by a configuration profile always win. `reset` cannot clear them and `defaults write`
+  cannot override them.
+- The settings that grant privileges — elevation, `IsPrivileged`, the installer allowlist — are read
+  only from administrator-managed sources, so they are not affected by `reset` and setting them here
+  does nothing. See [[Configuration]].
 
-Example:
-```bash
-./SupportCompanionCLI reset
-```
+## action
 
-Output Example:
-```bash
-UserDefaults have been reset to their default values.
-```
-
----
-
-### action
-
-Trigger an action by name. Provide the action name as an argument.
-
-Example:
 ```bash
 ./SupportCompanionCLI action "Run Munki Check"
 ```
 
----
+The name must match an entry in `Actions`. The CLI builds a `supportcompanion://run?action=…` URL and
+hands it to the app, so names containing spaces, `&` or `#` arrive intact. A privileged action still
+authenticates first if `RequirePrivilegedActionAuthentication` is set, and still runs through the
+helper, which looks the command up itself.
+
+## Output examples
 
 ### battery
 
-Output battery information.
-
-Example:
-```bash
-./SupportCompanionCLI battery
 ```
-
-Output Example:
-```bash
 🔋 Battery Information
 -----------------------
 Health:          88% 🔋
@@ -114,19 +73,9 @@ Charging Status: Not Charging
 Time Remaining:  N/A
 ```
 
----
-
 ### device
 
-Output device information.
-
-Example:
-```bash
-./SupportCompanionCLI device
 ```
-
-Output Example:
-```bash
 💻 Device Information
 -----------------------
 Hostname:       Awesome Mac
@@ -140,19 +89,9 @@ OS Version:     15.3.1
 OS Build:       24D70
 ```
 
----
-
 ### storage
 
-Output storage information.
-
-Example:
-```bash
-./SupportCompanionCLI storage
 ```
-
-Output Example:
-```bash
 💾 Storage Information
 -----------------------
 Storage Name:  Macintosh HD
@@ -160,19 +99,9 @@ Usage:         ▓▓▓▓▓░░░░░ 51.6%
 FileVault:     Enabled ✅
 ```
 
----
-
 ### mdm
 
-Output MDM information.
-
-Example:
-```bash
-./SupportCompanionCLI mdm
 ```
-
-Output Example:
-```bash
 🔒 MDM Information
 -----------------------
 Enrolled:      Yes (User Approved)
@@ -180,19 +109,9 @@ ABM:           Yes
 MDM URL:       i.manage.microsoft.com/DeviceGatewayProxy/ioshandler.ashx?Platform=MacMDM
 ```
 
----
-
 ### user
 
-Output user information.
-
-Example:
-```bash
-./SupportCompanionCLI mdm
 ```
-
-Output Example:
-```bash
 👤 User Information
 -----------------------
 Login: Geralt
@@ -202,19 +121,9 @@ Shell: /bin/zsh
 Admin: Yes
 ```
 
----
-
 ### kerberos
 
-Output Kerberos SSO information.
-
-Example:
-```bash
-./SupportCompanionCLI kerberos
 ```
-
-Output Example:
-```bash
 🎟 Kerberos SSO Information
 -----------------------
 Username: geroriv
@@ -224,19 +133,9 @@ Last Password Change: 76 days
 Last Local Password Change: 98 days
 ```
 
----
-
 ### psso
 
-Output Platform SSO information.
-
-Example:
-```bash
-./SupportCompanionCLI psso
 ```
-
-Output Example:
-```bash
 🎟 Platform SSO Information
 -----------------------
 Login Frequency: 64800
@@ -247,10 +146,3 @@ SDK Version: Unknown
 Shared Device Keys: true
 User Authorization Mode: Unknown
 ```
-
----
-
-## Additional Notes
-
-- Configuration Profiles: If specific keys are set via a macOS configuration profile (e.g., using MDM), those settings will always take precedence over any User Defaults configured by the app or CLI.
-- Permissions: Ensure you have proper permissions to execute the CLI from the Resources folder.
